@@ -1,0 +1,169 @@
+cohort,institution,parameter,sample_count
+Under-50M,Private,effective_spending_rate,18–32 per year
+Under-50M,Private,support_ratio,20–36 per year
+Under-50M,Private,expenses_to_endowment_ratio,20–36 per year
+Under-50M,Private,annual_expense_growth,20
+Under-50M,Private,tuition_share,20–36 per year
+Under-50M,Private,other_revenue_share,20–36 per year
+Under-50M,Private,net_tuition_growth,20
+Under-50M,Private,other_revenue_growth,20
+Under-50M,Private,enrollment_growth,24
+Under-50M,Private,tuition_discount_rate,20–36 per year
+Under-50M,Private,tuition_discount_change,20
+Under-50M,Private,gift_rate,20–36 per year
+Under-50M,Public,effective_spending_rate,30–42 per year
+Under-50M,Public,support_ratio,36–46 per year
+Under-50M,Public,expenses_to_endowment_ratio,37–47 per year
+Under-50M,Public,annual_expense_growth,38
+Under-50M,Public,tuition_share,37–47 per year
+Under-50M,Public,other_revenue_share,36–45 per year
+Under-50M,Public,net_tuition_growth,38
+Under-50M,Public,other_revenue_growth,38
+Under-50M,Public,enrollment_growth,31
+Under-50M,Public,tuition_discount_rate,35–44 per year
+Under-50M,Public,tuition_discount_change,36
+Under-50M,Public,gift_rate,36–46 per year
+51M-100M,Private,effective_spending_rate,44–53 per year
+51M-100M,Private,support_ratio,45–59 per year
+51M-100M,Private,expenses_to_endowment_ratio,45–59 per year
+51M-100M,Private,annual_expense_growth,54
+51M-100M,Private,tuition_share,45–59 per year
+51M-100M,Private,other_revenue_share,45–59 per year
+51M-100M,Private,net_tuition_growth,54
+51M-100M,Private,other_revenue_growth,54
+51M-100M,Private,enrollment_growth,41
+51M-100M,Private,tuition_discount_rate,45–59 per year
+51M-100M,Private,tuition_discount_change,54
+51M-100M,Private,gift_rate,45–59 per year
+51M-100M,Public,effective_spending_rate,27–31 per year
+51M-100M,Public,support_ratio,31–35 per year
+51M-100M,Public,expenses_to_endowment_ratio,31–35 per year
+51M-100M,Public,annual_expense_growth,31
+51M-100M,Public,tuition_share,31–35 per year
+51M-100M,Public,other_revenue_share,29–33 per year
+51M-100M,Public,net_tuition_growth,31
+51M-100M,Public,other_revenue_growth,31
+51M-100M,Public,enrollment_growth,24
+51M-100M,Public,tuition_discount_rate,28–32 per year
+51M-100M,Public,tuition_discount_change,30
+51M-100M,Public,gift_rate,31–35 per year
+101M-250M,Private,effective_spending_rate,66–74 per year
+101M-250M,Private,support_ratio,72–81 per year
+101M-250M,Private,expenses_to_endowment_ratio,72–81 per year
+101M-250M,Private,annual_expense_growth,72
+101M-250M,Private,tuition_share,72–81 per year
+101M-250M,Private,other_revenue_share,72–81 per year
+101M-250M,Private,net_tuition_growth,72
+101M-250M,Private,other_revenue_growth,72
+101M-250M,Private,enrollment_growth,67
+101M-250M,Private,tuition_discount_rate,72–81 per year
+101M-250M,Private,tuition_discount_change,72
+101M-250M,Private,gift_rate,72–81 per year
+101M-250M,Public,effective_spending_rate,41–45 per year
+101M-250M,Public,support_ratio,43–51 per year
+101M-250M,Public,expenses_to_endowment_ratio,43–51 per year
+101M-250M,Public,annual_expense_growth,51
+101M-250M,Public,tuition_share,43–51 per year
+101M-250M,Public,other_revenue_share,42–49 per year
+101M-250M,Public,net_tuition_growth,51
+101M-250M,Public,other_revenue_growth,51
+101M-250M,Public,enrollment_growth,34
+101M-250M,Public,tuition_discount_rate,40–46 per year
+101M-250M,Public,tuition_discount_change,46
+101M-250M,Public,gift_rate,43–51 per year
+251M-500M,Private,effective_spending_rate,41–54 per year
+251M-500M,Private,support_ratio,42–59 per year
+251M-500M,Private,expenses_to_endowment_ratio,42–59 per year
+251M-500M,Private,annual_expense_growth,59
+251M-500M,Private,tuition_share,42–59 per year
+251M-500M,Private,other_revenue_share,42–59 per year
+251M-500M,Private,net_tuition_growth,59
+251M-500M,Private,other_revenue_growth,59
+251M-500M,Private,enrollment_growth,47
+251M-500M,Private,tuition_discount_rate,42–59 per year
+251M-500M,Private,tuition_discount_change,59
+251M-500M,Private,gift_rate,42–59 per year
+251M-500M,Public,effective_spending_rate,18–20 per year
+251M-500M,Public,support_ratio,19–22 per year
+251M-500M,Public,expenses_to_endowment_ratio,19–22 per year
+251M-500M,Public,annual_expense_growth,20
+251M-500M,Public,tuition_share,19–22 per year
+251M-500M,Public,other_revenue_share,16–20 per year
+251M-500M,Public,net_tuition_growth,20
+251M-500M,Public,other_revenue_growth,20
+251M-500M,Public,enrollment_growth,17
+251M-500M,Public,tuition_discount_rate,14–19 per year
+251M-500M,Public,tuition_discount_change,18
+251M-500M,Public,gift_rate,19–22 per year
+501M-1B,Private,effective_spending_rate,36–46 per year
+501M-1B,Private,support_ratio,38–47 per year
+501M-1B,Private,expenses_to_endowment_ratio,38–47 per year
+501M-1B,Private,annual_expense_growth,38
+501M-1B,Private,tuition_share,38–47 per year
+501M-1B,Private,other_revenue_share,38–47 per year
+501M-1B,Private,net_tuition_growth,38
+501M-1B,Private,other_revenue_growth,38
+501M-1B,Private,enrollment_growth,37
+501M-1B,Private,tuition_discount_rate,38–47 per year
+501M-1B,Private,tuition_discount_change,38
+501M-1B,Private,gift_rate,38–47 per year
+501M-1B,Public,effective_spending_rate,16–22 per year
+501M-1B,Public,support_ratio,17–22 per year
+501M-1B,Public,expenses_to_endowment_ratio,17–22 per year
+501M-1B,Public,annual_expense_growth,22
+501M-1B,Public,tuition_share,17–22 per year
+501M-1B,Public,other_revenue_share,15–19 per year
+501M-1B,Public,net_tuition_growth,21
+501M-1B,Public,other_revenue_growth,22
+501M-1B,Public,enrollment_growth,20
+501M-1B,Public,tuition_discount_rate,13–16 per year
+501M-1B,Public,tuition_discount_change,16
+501M-1B,Public,gift_rate,17–22 per year
+1B-5B,Private,effective_spending_rate,43–61 per year
+1B-5B,Private,support_ratio,43–61 per year
+1B-5B,Private,expenses_to_endowment_ratio,43–61 per year
+1B-5B,Private,annual_expense_growth,60
+1B-5B,Private,tuition_share,43–61 per year
+1B-5B,Private,other_revenue_share,43–61 per year
+1B-5B,Private,net_tuition_growth,59
+1B-5B,Private,other_revenue_growth,60
+1B-5B,Private,enrollment_growth,55
+1B-5B,Private,tuition_discount_rate,42–60 per year
+1B-5B,Private,tuition_discount_change,59
+1B-5B,Private,gift_rate,43–61 per year
+1B-5B,Public,effective_spending_rate,26–28 per year
+1B-5B,Public,support_ratio,26–29 per year
+1B-5B,Public,expenses_to_endowment_ratio,27–30 per year
+1B-5B,Public,annual_expense_growth,29
+1B-5B,Public,tuition_share,27–30 per year
+1B-5B,Public,other_revenue_share,24–27 per year
+1B-5B,Public,net_tuition_growth,23
+1B-5B,Public,other_revenue_growth,29
+1B-5B,Public,enrollment_growth,22
+1B-5B,Public,tuition_discount_rate,20–22 per year
+1B-5B,Public,tuition_discount_change,21
+1B-5B,Public,gift_rate,26–29 per year
+Over-5B,Private,effective_spending_rate,19–19 per year
+Over-5B,Private,support_ratio,19–21 per year
+Over-5B,Private,expenses_to_endowment_ratio,19–21 per year
+Over-5B,Private,annual_expense_growth,21
+Over-5B,Private,tuition_share,19–21 per year
+Over-5B,Private,other_revenue_share,19–21 per year
+Over-5B,Private,net_tuition_growth,21
+Over-5B,Private,other_revenue_growth,21
+Over-5B,Private,enrollment_growth,19
+Over-5B,Private,tuition_discount_rate,19–21 per year
+Over-5B,Private,tuition_discount_change,21
+Over-5B,Private,gift_rate,19–21 per year
+Over-5B,Public,effective_spending_rate,5–8 per year
+Over-5B,Public,support_ratio,5–8 per year
+Over-5B,Public,expenses_to_endowment_ratio,5–8 per year
+Over-5B,Public,annual_expense_growth,8
+Over-5B,Public,tuition_share,5–8 per year
+Over-5B,Public,other_revenue_share,5–8 per year
+Over-5B,Public,net_tuition_growth,7
+Over-5B,Public,other_revenue_growth,8
+Over-5B,Public,enrollment_growth,8
+Over-5B,Public,tuition_discount_rate,3–6 per year
+Over-5B,Public,tuition_discount_change,6
+Over-5B,Public,gift_rate,5–8 per year

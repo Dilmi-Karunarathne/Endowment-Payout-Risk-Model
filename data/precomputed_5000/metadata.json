@@ -1,0 +1,23 @@
+{
+  "engine": "the model 17-asset forward prototype v5",
+  "seed": 42,
+  "paths": 5000,
+  "scenarios": [
+    "Baseline",
+    "High inflation & rates",
+    "Prolonged downturn & liquidity pressure",
+    "10% enrollment decline"
+  ],
+  "initial_endowment_m": [
+    150,
+    3000
+  ],
+  "institution": "Private",
+  "profile": "Base (raw median P50)",
+  "source": "November 2026 portfolio data and exact FY2020\u2013FY2024 $101M\u2013$250M/$1B\u2013$5B institutional cohort data",
+  "institutional_cohorts": {
+    "150M": "101M-250M",
+    "3000M": "1B-5B"
+  },
+  "limitations": "Forward weights from Aug 2026 frozen for Optimized Annual. Sampled asset joint returns 2007Q1\u20132026Q2. Enrollment assumptions provisional and not validated. Not a full monthly portfolio optimizer."
+}
