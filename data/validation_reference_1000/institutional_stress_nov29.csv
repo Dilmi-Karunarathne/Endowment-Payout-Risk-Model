@@ -1,0 +1,17 @@
+Institution,Start_Endowment_M,Case,Simulations,Seed,First_Year_Planned_Payout_M,First_Year_Tuition_Loss_M,First_Year_Expense_Growth_Avoided_M,First_Year_Funding_Gap_M,Second_Year_Funding_Gap_M,Mean_Extra_Paid_Y1_M,Max_Unpaid_Payout_Probability_Pct,Median_Ending_Real_Endowment_M,Median_Portfolio_Annual_Return_Pct
+Private,150.0,Baseline,1000,42,7.345887,0.0,0.0,0.0,0.0,0.0,0.0,179.822271,9.157512
+Private,150.0,Enrollment stress: unchanged spending,1000,42,7.345887,2.471365,2.039193,0.432172,1.966684,0.0,0.0,179.822271,9.157512
+Private,150.0,Enrollment stress + extra endowment support,1000,42,7.345887,2.471365,2.039193,0.432172,1.966684,0.154113,0.0,179.16656,9.160134
+Private,150.0,Enrollment stress + five-year spending,1000,42,7.725,2.471365,2.039193,0.432172,1.966684,0.0,0.0,178.5951,9.181795
+Private,3000.0,Baseline,1000,42,135.645429,0.0,0.0,0.0,0.0,0.0,0.0,3941.637253,10.912315
+Private,3000.0,Enrollment stress: unchanged spending,1000,42,135.645429,17.941486,38.187946,0.0,0.0,0.0,0.0,3941.637253,10.912315
+Private,3000.0,Enrollment stress + extra endowment support,1000,42,135.645429,17.941486,38.187946,0.0,0.0,0.0,0.0,3941.637253,10.912315
+Private,3000.0,Enrollment stress + five-year spending,1000,42,146.1,17.941486,38.187946,0.0,0.0,0.0,0.0,3906.323101,10.942432
+Public,150.0,Baseline,1000,42,6.050765,0.0,0.0,0.0,0.0,0.0,0.0,207.221612,9.095117
+Public,150.0,Enrollment stress: unchanged spending,1000,42,6.050765,12.836443,15.275022,0.0,0.0,0.0,0.0,207.221612,9.095117
+Public,150.0,Enrollment stress + extra endowment support,1000,42,6.050765,12.836443,15.275022,0.0,0.0,0.0,0.0,207.221612,9.095117
+Public,150.0,Enrollment stress + five-year spending,1000,42,6.57,12.836443,15.275022,0.0,0.0,0.0,0.0,205.624811,9.095481
+Public,3000.0,Baseline,1000,42,112.735839,0.0,0.0,0.0,0.0,0.0,0.0,4271.657551,10.782785
+Public,3000.0,Enrollment stress: unchanged spending,1000,42,112.735839,55.253099,157.914826,0.0,0.0,0.0,0.0,4271.657551,10.782785
+Public,3000.0,Enrollment stress + extra endowment support,1000,42,112.735839,55.253099,157.914826,0.0,0.0,0.0,0.0,4271.657551,10.782785
+Public,3000.0,Enrollment stress + five-year spending,1000,42,119.7,55.253099,157.914826,0.0,0.0,0.0,0.0,4254.741764,10.792593

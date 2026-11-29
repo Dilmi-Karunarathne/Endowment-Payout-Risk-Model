@@ -1,0 +1,19 @@
+{
+  "paths": 1000,
+  "seed": 42,
+  "institution": "Private",
+  "profile": "Base",
+  "small_endowment_m": 150.0,
+  "large_endowment_m": 3000.0,
+  "forward_years": "2027-2031",
+  "historical_strategy_window": "2011-09 to 2026-08",
+  "peer_window": "2020-07 to 2025-06",
+  "spending_method": "Three-year average",
+  "interpretation": "Descriptive plausibility comparisons only; differing windows and methods.",
+  "institutional_return_target": "No independent 2027\u20132031 return target for either cohort; peer history covers broad Small/Large groups",
+  "institutional_cohort_mapping": {
+    "150M": "101M-250M",
+    "3000M": "1B-5B"
+  },
+  "caution": "Institutional benchmark source data restricted to internal research."
+}
