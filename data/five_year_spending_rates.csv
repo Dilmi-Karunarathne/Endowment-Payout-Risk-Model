@@ -1,0 +1,5 @@
+cohort,institution_type,effective_spending_rate,smoothing_years,floor,ceiling,source
+101M-250M,Private,0.0515,5,none,none,"Institutional research memo, November 2026, page 1"
+101M-250M,Public,0.0438,5,none,none,"Institutional research memo, November 2026, page 1"
+1B-5B,Private,0.0487,5,none,none,"Institutional research memo, November 2026, page 1"
+1B-5B,Public,0.0399,5,none,none,"Institutional research memo, November 2026, page 1"

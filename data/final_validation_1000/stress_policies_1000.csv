@@ -1,0 +1,21 @@
+Institution,Initial endowment ($M),Scenario,Policy,Median ending real wealth / initial (%),Unpaid payout risk (%),Median minimum liquidity buffer (x),Mean 2027 enrollment gap ($M),Mean 2028 enrollment gap ($M),Mean cumulative extra support actually paid ($M),ES95 (%)
+Private,150.0,10% enrollment decline,Keep spending rule,119.8815142842249,0.0,10.637140255165304,0.4321720445137496,1.9666838598086758,0.0,45.4832431023923
+Private,150.0,10% enrollment decline,Request extra enrollment support,119.44437360592747,0.0,10.319829348081106,0.4321720445137496,1.9666838598086758,0.7070693998158875,45.66020577064643
+Private,150.0,10% enrollment decline,Five-year average spending,119.06339974196148,0.0,10.400861615070832,0.4321720445137496,1.9666838598086758,0.0,48.480889414898215
+Private,150.0,High inflation & rates,Keep spending rule,60.64063101047872,0.0,8.332713715789327,0.0,0.0,0.0,71.19071208598204
+Private,150.0,Prolonged downturn & liquidity pressure,Keep spending rule,71.70315902325332,0.0,6.0247768172142555,0.0,0.0,0.0,65.24093540241732
+Private,3000.0,10% enrollment decline,Keep spending rule,131.387908449778,0.0,4.300560954600602,0.0,0.0,0.0,46.94177011744418
+Private,3000.0,10% enrollment decline,Request extra enrollment support,131.387908449778,0.0,4.300560954600602,0.0,0.0,0.0,46.94177011744418
+Private,3000.0,10% enrollment decline,Five-year average spending,130.21077003397488,0.0,4.146838907522199,0.0,0.0,0.0,49.5335546238222
+Private,3000.0,High inflation & rates,Keep spending rule,61.66732005964951,0.0,3.091856927634442,0.0,0.0,0.0,73.95098700698027
+Private,3000.0,Prolonged downturn & liquidity pressure,Keep spending rule,79.21917339959828,0.0,1.6274665447815742,0.0,0.0,0.0,66.9287537821156
+Public,150.0,10% enrollment decline,Keep spending rule,138.14774117580532,0.0,12.26679716918023,0.0,0.0,0.0,36.22284376234434
+Public,150.0,10% enrollment decline,Request extra enrollment support,138.14774117580532,0.0,12.26679716918023,0.0,0.0,0.0,36.22284376234434
+Public,150.0,10% enrollment decline,Five-year average spending,137.0832075755219,0.0,11.773558214414773,0.0,0.0,0.0,38.13088396097249
+Public,150.0,High inflation & rates,Keep spending rule,70.39836691473876,0.0,9.753618638723628,0.0,0.0,0.0,66.17301034636765
+Public,150.0,Prolonged downturn & liquidity pressure,Keep spending rule,80.81485670340383,0.0,6.961607259402568,0.0,0.0,0.0,60.302966294840445
+Public,3000.0,10% enrollment decline,Keep spending rule,142.38858502205264,0.0,4.810209070987456,0.0,0.0,0.0,41.6178049717218
+Public,3000.0,10% enrollment decline,Request extra enrollment support,142.38858502205264,0.0,4.810209070987456,0.0,0.0,0.0,41.6178049717218
+Public,3000.0,10% enrollment decline,Five-year average spending,141.8247254588485,0.0,4.74094786489707,0.0,0.0,0.0,42.95921684515449
+Public,3000.0,High inflation & rates,Keep spending rule,67.1386738442967,0.0,3.4841729709696345,0.0,0.0,0.0,71.31289403430272
+Public,3000.0,Prolonged downturn & liquidity pressure,Keep spending rule,85.14198244080538,0.0,1.8865661764363328,0.0,0.0,0.0,64.08586464719097
