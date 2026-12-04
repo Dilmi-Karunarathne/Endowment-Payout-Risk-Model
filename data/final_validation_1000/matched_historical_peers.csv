@@ -1,0 +1,9 @@
+Size,Strategy,Strategy ID,Strategy historical return Jul2020–Jun2025 (%),Institutional peer P25 (%),Institutional peer median (%),Institutional peer P75 (%),Institutions,Within historical institutional interquartile band
+Small,Static Policy,Small_StaticPolicy,10.882783842814337,8.9,9.64,10.4,357,False
+Small,Optimized Fixed,Small_OptimizedFixed,9.566261670449316,8.9,9.64,10.4,357,True
+Small,Optimized Annual,Small_OptimizedAnnual,10.487803183340016,8.9,9.64,10.4,357,False
+Small,70/30 Global Equity / US Bonds,Benchmark_70_30,9.311011944898562,8.9,9.64,10.4,357,True
+Large,Static Policy,Large_StaticPolicy,11.428424139513549,10.0,10.9,11.68,213,True
+Large,Policy Equity Trend,Large_PolicyEquityTrend,10.209291530164766,10.0,10.9,11.68,213,True
+Large,Optimized Annual,Large_OptimizedAnnual,9.773107641374935,10.0,10.9,11.68,213,False
+Large,70/30 Global Equity / US Bonds,Benchmark_70_30,9.311011944898562,10.0,10.9,11.68,213,False

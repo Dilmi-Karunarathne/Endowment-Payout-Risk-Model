@@ -1,0 +1,26 @@
+{
+  "model_version": "Research Updates Nov 29 2026 / independent validation Nov 30 2026",
+  "methods": "5-year forward Monte Carlo, 4-quarter block bootstrap, 17 assets, 2007Q1\u20132026Q2 history",
+  "seeds": [
+    42,
+    7,
+    101,
+    2026,
+    31415
+  ],
+  "default_paths": 1000,
+  "main_research_sizes_usd_millions": [
+    150,
+    3000
+  ],
+  "source_caveats": [
+    "Annual optimizer is not implemented in forward simulation",
+    "Public 1-year enrollment stress timing interpretation is unconfirmed",
+    "No independent future 2027\u20132031 return target exists",
+    "Portfolio-return comparisons use different historical and forward windows",
+    "Peer risk distributions unavailable in provided peer benchmark CSV"
+  ],
+  "cashflow_identity": "ending = beginning + gains net of routine rebalancing + restricted gifts - actual payout - extra funded support - asset-sale costs",
+  "zero_event_upper_bound_95pct_in_1000_paths": 0.29912495450953314,
+  "status": "Validation evidence; not faculty investment research signoff"
+}

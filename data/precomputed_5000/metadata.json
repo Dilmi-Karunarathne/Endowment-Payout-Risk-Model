@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-11-29",
+  "paths": 5000,
+  "random_seed": 42,
+  "contents": "Eight baseline-only snapshots: 4 strategies \u00d7 two sizes (Private, Base).",
+  "institution": "Private",
+  "profile": "Base",
+  "initial_endowment_m": [
+    150,
+    3000
+  ],
+  "scenarios_in_file": [
+    "Baseline"
+  ],
+  "validation": "Preserved, unchanged baseline outputs from prior version. Baseline calculations are unchanged by the five-year policy and enrollment stress updates. No historical stress snapshots included.",
+  "warning": "DO NOT use these baseline-only files as five-year-policy or enrollment-stress reference results. Regenerate stress snapshots on demand using precompute_final_results.py.",
+  "limitations": "Illustrative; annual optimized weights remain frozen; not research sign-off."
+}

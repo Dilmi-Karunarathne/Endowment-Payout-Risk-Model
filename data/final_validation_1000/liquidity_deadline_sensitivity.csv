@@ -1,0 +1,31 @@
+Institution,Initial endowment ($M),Strategy,Seed,Paths,Asset sale deadline (months),Reserve years,Scenario,Probability of any unpaid scheduled payout (%),Median min liquidity buffer (x),Median real ending wealth / initial (%)
+Private,3000.0,Static Policy,42,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,1.6274665447815742,79.21917339959828
+Private,3000.0,Static Policy,42,1000,1,1.0,Prolonged downturn & liquidity pressure,7.8,1.6274665447815742,79.28823152591212
+Private,3000.0,Policy Equity Trend,42,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,2.4681457422562367,95.72418570022353
+Private,3000.0,Policy Equity Trend,42,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,2.4681457422562367,95.72418570022353
+Private,3000.0,Optimized Annual,42,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,73.03773612495786
+Private,3000.0,Optimized Annual,42,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,73.03773612495786
+Private,3000.0,Static Policy,7,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,1.617388836883819,78.33208885397102
+Private,3000.0,Static Policy,7,1000,1,1.0,Prolonged downturn & liquidity pressure,7.3,1.617388836883819,78.33208885397102
+Private,3000.0,Policy Equity Trend,7,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,2.478831084598408,94.70968266411509
+Private,3000.0,Policy Equity Trend,7,1000,1,1.0,Prolonged downturn & liquidity pressure,0.1,2.478831084598408,94.70968266411509
+Private,3000.0,Optimized Annual,7,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,72.42672203461161
+Private,3000.0,Optimized Annual,7,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,72.42672203461161
+Private,3000.0,Static Policy,101,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,1.6119729447189761,79.55020807721901
+Private,3000.0,Static Policy,101,1000,1,1.0,Prolonged downturn & liquidity pressure,7.8,1.6119729447189761,79.64065732219842
+Private,3000.0,Policy Equity Trend,101,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,2.4677712401873775,95.62478149604834
+Private,3000.0,Policy Equity Trend,101,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,2.4677712401873775,95.62478149604834
+Private,3000.0,Optimized Annual,101,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,73.68651426162266
+Private,3000.0,Optimized Annual,101,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,73.68651426162266
+Private,3000.0,Static Policy,2026,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,1.5924587197821491,78.15207229082326
+Private,3000.0,Static Policy,2026,1000,1,1.0,Prolonged downturn & liquidity pressure,10.0,1.5924587197821491,78.15207229082326
+Private,3000.0,Policy Equity Trend,2026,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,2.453727357760825,94.34249857828193
+Private,3000.0,Policy Equity Trend,2026,1000,1,1.0,Prolonged downturn & liquidity pressure,0.2,2.453727357760825,94.34249857828193
+Private,3000.0,Optimized Annual,2026,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,71.88929915918573
+Private,3000.0,Optimized Annual,2026,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,71.88929915918573
+Private,3000.0,Static Policy,31415,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,1.6106722567368221,79.30621983407245
+Private,3000.0,Static Policy,31415,1000,1,1.0,Prolonged downturn & liquidity pressure,7.5,1.6106722567368221,79.40212687925458
+Private,3000.0,Policy Equity Trend,31415,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,2.4724507174604606,95.47248602399846
+Private,3000.0,Policy Equity Trend,31415,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,2.4724507174604606,95.47248602399846
+Private,3000.0,Optimized Annual,31415,1000,3,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,73.91065120340745
+Private,3000.0,Optimized Annual,31415,1000,1,1.0,Prolonged downturn & liquidity pressure,0.0,4.206743205090118,73.91065120340745
